@@ -1,4 +1,1 @@
-node_modules/
-__pycache__/
-*.log
-
+node_modules
