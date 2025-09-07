@@ -1,0 +1,2 @@
+logs:
+  - path: /var/log/nginx/access.log
