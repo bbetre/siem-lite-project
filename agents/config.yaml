@@ -1,2 +1,2 @@
-logs:
-  - path: /var/log/nginx/access.log
+textlogs:
+  - path: test_logs/access.log
