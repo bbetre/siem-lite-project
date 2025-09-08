@@ -336,4 +336,5 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-**Made with ❤️ for cybersecurity professionals**
+**BetreMariyam Yosef & Biruk Damtew**
+** afrodigital.et **
