@@ -336,5 +336,11 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-**BetreMariyam Yosef & Biruk Damtew**
-** afrodigital.et **
+## 🌍 Afro Digital
+
+[AfroDigital.et](https://www.afrodigital.et) is a creative digital agency based in Ethiopia, dedicated to empowering local businesses through innovative web development, digital marketing, and graphic design solutions. We help transform your brand from “word of mouth” to “found on Google.”
+
+### 👥 Team
+
+- [BetreMariyam Yosef](https://www.linkedin.com/in/betremariyamyosef/) — 
+- Biruk Damtew — Co-Founder  
