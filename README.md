@@ -48,7 +48,7 @@ A lightweight Security Information and Event Management (SIEM) system with AI-po
 
 ```bash
 # Clone the repository
-git clone <repository-url>
+git clone https://github.com/bbetre/siem-lite-project.git
 cd siem-lite-project
 
 # Run the automated setup script
