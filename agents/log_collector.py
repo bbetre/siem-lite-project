@@ -77,6 +77,7 @@ class LogCollector:
             if log_path:
                 thread = threading.Thread(
                     target=self._collect_logs_worker, args=(log_path,))
+                thread.daemon = True  # Allow main thread to exit even if this thread is blocking
                 thread.start()
                 threads.append(thread)
                 print(f"Started monitoring: {log_path}")
@@ -93,6 +94,10 @@ class LogCollector:
             except KeyboardInterrupt:
                 print("\nShutting down log collector.")
                 self.shutdown_event.set()
+                # Wait for a moment for threads to see the shutdown event if they are not blocked
+                # In this specific case with tailer, daemon threads are more reliable for shutdown
+                for thread in threads:
+                    thread.join(timeout=1.0)
                 break
 
 

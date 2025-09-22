@@ -1,2 +1,11 @@
 node_modules
 .DS_Store
+# SIEM Lite specific
+siem_data.db
+*.db
+models/*.pkl
+logs/*.log
+data/*
+!data/.gitkeep
+!logs/.gitkeep
+.env
